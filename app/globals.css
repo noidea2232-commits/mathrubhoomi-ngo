@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAF9F6;
+  --foreground: #18181B;
+  --surface: #F3F1EC;
+  --forest: #143D2B;
+  --forest-dark: #0F2E20;
+  --saffron: #D97706;
+  --saffron-dark: #B45309;
+  --slate-body: #52525B;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ivory: #FAF9F6;
+  --color-surface: #F3F1EC;
+  --color-forest: #143D2B;
+  --color-forest-dark: #0F2E20;
+  --color-saffron: #D97706;
+  --color-saffron-dark: #B45309;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAF9F6;
+  color: #18181B;
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, .font-editorial {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+::selection {
+  background-color: #143D2B;
+  color: #FAF9F6;
+}
